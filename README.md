@@ -1,8 +1,12 @@
 # Hi 👋, I'm Rokaya
 
-\<h3 align="center">Java Backend Developer | Spring Boot | Microservices | REST APIs\</h3>
+<h3 align="center">Fullstack Developer | Java · Spring Boot · Laravel · Symfony</h3>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=rokaya-mk&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=rokaya-mk\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile views" />   \<img src="[https://img.shields.io/badge/Open%20to%20Work-success?style=flat&logo=briefcase&logoColor=white](https://img.shields.io/badge/Open%20to%20Work-success?style=flat\&logo=briefcase\&logoColor=white)" alt="Open to Work" /> \</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rokaya-mk&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-success?style=flat&logo=briefcase&logoColor=white" alt="Open to Work" />
+</p>
+
 
 ---
 
