@@ -7,7 +7,6 @@
   <img src="https://img.shields.io/badge/Open%20to%20Work-success?style=flat&logo=briefcase&logoColor=white" alt="Open to Work" />
 </p>
 
-
 ---
 
 ### 👩‍💻 About Me
@@ -37,27 +36,27 @@
 
 #### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,php,laravel,symfony](https://skillicons.dev/icons?i=java,spring,php,laravel,symfony)" alt="Backend technologies" />
-\</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,symfony" alt="Backend technologies" />
+</p>
 
 #### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis](https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis)" alt="Databases" />
-\</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="Databases" />
+</p>
 
 #### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=angular,vue,ts,js,html,css,tailwind](https://skillicons.dev/icons?i=angular,vue,ts,js,html,css,tailwind)" alt="Frontend technologies" />
-\</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=angular,vue,ts,js,html,css,tailwind" alt="Frontend technologies" />
+</p>
 
 #### DevOps & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,aws,git,github,linux,postman](https://skillicons.dev/icons?i=docker,aws,git,github,linux,postman)" alt="DevOps and tools" />
-\</p>
+<p>
+&#x20; <img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,postman" alt="DevOps and tools" />
+</p>
 
 ---
 
@@ -74,14 +73,14 @@
 
 ### 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=rokaya-mk&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=rokaya-mk\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" width="48%" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs?username=rokaya-mk&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs?username=rokaya-mk\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" width="48%" />
-\</p>
+<p align="center">
+&#x20; <img src="https://github-readme-stats.vercel.app/api?username=rokaya-mk&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="48%" />
+&#x20; <img src="https://github-readme-stats.vercel.app/api/top-langs?username=rokaya-mk&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=rokaya-mk&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=rokaya-mk\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" />
-\</p>
+<p align="center">
+&#x20; <img src="https://github-readme-streak-stats.herokuapp.com/?user=rokaya-mk&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 ---
 
